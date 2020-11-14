@@ -39,37 +39,37 @@ The data is solely collected from the users(Job seekers and Employers). The Proj
 
 For this application to work the data will be extracted from other job finding websites like Indeed using web scraping. The job posting details will be fetched from “indeed” using web scraping.
 
-## **Working Screens:
+## **Working Screens:**
 
-Register page
+**Register page**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Registration%20page.PNG)
 
-Login Page
+**Login Page**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Loginpage.PNG)
 
-Recommendations page
+**Recommendations page**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Reccommendations.PNG)
 
-Resume upload page
+**Resume upload page**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Resume%20page.PNG)
 
-Upload successful pop-up:
+**Upload successful pop-up**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/upload_successful.PNG)
 
-Searched upon technologies and location
+**Searched upon technologies and location**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/searchpostion.PNG)
 
-Exploring career path
+**Exploring career path**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/careerpath.PNG)
 
-Job recommendations obtained
+**Job recommendations obtained**
 
 ![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Job_careers.PNG)
 
