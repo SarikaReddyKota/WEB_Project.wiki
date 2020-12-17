@@ -43,33 +43,38 @@ For this application to work the data will be extracted from other job finding w
 
 **Register page**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Registration%20page.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/2.PNG)
 
 **Login Page**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Loginpage.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/1.PNG)
+
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/3.PNG)
 
 **Recommendations page**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Reccommendations.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/4.PNG)
 
 **Resume upload page**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Resume%20page.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/7.PNG)
 
 **Upload successful pop-up**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/upload_successful.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/9.PNG)
 
 **Searched upon technologies and location**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/searchpostion.PNG)
-
-**Exploring career path**
-
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/careerpath.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/6.PNG)
 
 **Job recommendations obtained**
 
-![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/Job_careers.PNG)
+![](https://github.com/SarikaReddyKota/WEB_Project/blob/main/Documentation/11.PNG)
+
+## **Issues and concerns:**
+
+In order to get the dynamic web scrapping we faced the issue in forming the URL which is overcome by sending the request URL from express which will formed based on the user input.
+
+Faced issue when trying to manipulate the reference object we faced issue with shallow copy in javascript we resolved by making the deep copy of that object.
+
 
